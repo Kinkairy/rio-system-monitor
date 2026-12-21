@@ -1,5 +1,7 @@
 # Third-party notices
 
+- Windows certificate validation uses truststore 0.10.5 (MIT). See [license](docs/third-party/truststore/LICENSE.txt) and [source](https://github.com/sethmlarson/truststore).
+
 - Optional temperature support uses the unmodified LibreHardwareMonitor 0.9.6
   release (MPL-2.0) and signed PawnIO 2.2.0 installer, fetched and verified by
   `sensors/Build-Sensors.ps1`. No driver binary is tracked in this repository.
